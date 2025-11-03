@@ -1,0 +1,60 @@
+/* All Common css Start */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+a{
+    text-decoration: none;
+}
+ul
+ol{
+    list-style-type: none;
+
+}
+.container{
+    width: 1210px;
+    margin: 0 auto;
+}
+/* All Common css End  */
+
+/* Hearder Pat Start  */
+#headerPart{
+    background: white;
+  }
+ .header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ }
+.menu ul{
+    display: flex;
+    align-items: center;
+}
+.menu ul, li, a{
+    padding: 0 25px;
+    list-style-type: none;
+    line-height: 70px;
+    font-weight: 400;
+    font-size: 14px;
+    text-transform: uppercase;
+    color: black;
+
+}
+.button a{
+    padding: 10px 20px;
+    background: #5e3bee;
+    border-radius: 50px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 14px;
+    text-transform: uppercase;
+    
+    
+}
+.button i{
+    margin-left: 6px;
+}
+/* Headre Pat End */
